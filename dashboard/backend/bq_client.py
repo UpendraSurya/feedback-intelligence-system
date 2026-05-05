@@ -16,7 +16,7 @@ def get_client() -> bigquery_client.Client:
             if _client is None:
                 creds = Credentials.from_service_account_file(
                     SERVICE_ACCOUNT_PATH,
-                    scopes=["https://www.googleapis.com/auth/bigquery.readonly"]
+                    scopes=["https://www.googleapis.com/auth/bigquery"]
                 )
                 _client = bigquery_client.Client(project=BQ_PROJECT, credentials=creds)
     return _client
