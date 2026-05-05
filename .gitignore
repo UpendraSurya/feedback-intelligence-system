@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# Google credentials — never commit
+dashboard/backend/service_account.json
+feedback-analysis/service_account.json
+
+# Frontend build
+dashboard/frontend/dist/
+dashboard/frontend/node_modules/
+
+# Brainstorm session files
+.superpowers/
+
+# OS
+.DS_Store
