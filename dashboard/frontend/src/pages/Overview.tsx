@@ -50,12 +50,12 @@ export default function Overview() {
             <h3 style={{ fontSize: 13, marginBottom: 16, color: 'var(--fg-1)' }}>Ratings by Week</h3>
             <ResponsiveContainer width="100%" height={200}>
               <BarChart data={chartData}>
-                <XAxis dataKey="name" tick={{ fill: 'var(--fg-3)', fontSize: 11 }} axisLine={false} tickLine={false} />
-                <YAxis domain={[0, 5]} tick={{ fill: 'var(--fg-3)', fontSize: 11 }} axisLine={false} tickLine={false} />
-                <Tooltip contentStyle={{ background: 'var(--bg-elevated)', border: '1px solid var(--border)', borderRadius: 4, color: 'var(--fg-1)' }} />
-                <Bar dataKey="Session" fill="var(--accent)" radius={[2,2,0,0]} />
-                <Bar dataKey="Trainer" fill="var(--success)" radius={[2,2,0,0]} />
-                <Bar dataKey="Content" fill="var(--warning)" radius={[2,2,0,0]} />
+                <XAxis dataKey="name" tick={{ fill: '#555555', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <YAxis domain={[0, 5]} tick={{ fill: '#555555', fontSize: 11 }} axisLine={false} tickLine={false} />
+                <Tooltip contentStyle={{ background: '#1a1a1a', border: '1px solid #2a2a2a', borderRadius: 4, color: '#f0f0f0' }} />
+                <Bar dataKey="Session" fill="#4F7FFF" radius={[2,2,0,0]} />
+                <Bar dataKey="Trainer" fill="#22C55E" radius={[2,2,0,0]} />
+                <Bar dataKey="Content" fill="#FF9900" radius={[2,2,0,0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
