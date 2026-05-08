@@ -24,11 +24,11 @@ export default function Instructors() {
         <h3 style={{ fontSize: 13, marginBottom: 16 }}>Trainer Rating Leaderboard</h3>
         <ResponsiveContainer width="100%" height={Math.max(data.length * 36, 120)}>
           <BarChart data={data} layout="vertical">
-            <XAxis type="number" domain={[0,5]} tick={{ fill: 'var(--fg-3)', fontSize: 11 }} axisLine={false} tickLine={false} />
-            <YAxis type="category" dataKey="Instructor_Name" width={130} tick={{ fill: 'var(--fg-2)', fontSize: 12 }} axisLine={false} tickLine={false} />
-            <Tooltip contentStyle={{ background: 'var(--bg-elevated)', border: '1px solid var(--border)', borderRadius: 4, color: 'var(--fg-1)' }} />
+            <XAxis type="number" domain={[0,5]} tick={{ fill: '#555555', fontSize: 11 }} axisLine={false} tickLine={false} />
+            <YAxis type="category" dataKey="Instructor_Name" width={130} tick={{ fill: '#888888', fontSize: 12 }} axisLine={false} tickLine={false} />
+            <Tooltip contentStyle={{ background: '#1a1a1a', border: '1px solid #2a2a2a', borderRadius: 4, color: '#f0f0f0' }} />
             <Bar dataKey="avg_trainer_rating" name="Trainer Rating" radius={[0,2,2,0]}>
-              {data.map((_, i) => <Cell key={i} fill="var(--accent)" />)}
+              {data.map((_, i) => <Cell key={i} fill="#4F7FFF" />)}
             </Bar>
           </BarChart>
         </ResponsiveContainer>
