@@ -14,8 +14,9 @@ feedback-analysis/service_account.json
 dashboard/frontend/dist/
 dashboard/frontend/node_modules/
 
-# Brainstorm session files
+# Internal tooling / session files
 .superpowers/
+docs/superpowers/
 
 # OS
 .DS_Store
