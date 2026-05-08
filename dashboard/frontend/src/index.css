@@ -69,3 +69,50 @@ h1, h2, h3, h4 {
   border-radius: 6px !important;
   color: var(--fg-1) !important;
 }
+
+/* Geometric animations */
+@keyframes geo-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%       { transform: translateY(-10px) rotate(6deg); }
+}
+@keyframes geo-spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes geo-pulse {
+  0%, 100% { opacity: 0.15; }
+  50%       { opacity: 0.35; }
+}
+@keyframes geo-drift {
+  0%   { transform: translate(0,0) rotate(12deg); }
+  33%  { transform: translate(6px,-8px) rotate(20deg); }
+  66%  { transform: translate(-4px,5px) rotate(6deg); }
+  100% { transform: translate(0,0) rotate(12deg); }
+}
+
+.geo-float      { animation: geo-float 7s ease-in-out infinite; }
+.geo-float-slow { animation: geo-float 11s ease-in-out infinite; }
+.geo-spin       { animation: geo-spin-slow 20s linear infinite; }
+.geo-pulse      { animation: geo-pulse 4s ease-in-out infinite; }
+.geo-drift      { animation: geo-drift 9s ease-in-out infinite; }
+
+/* Stat card glow accent */
+.stat-card-accent {
+  position: relative;
+  overflow: hidden;
+}
+.stat-card-accent::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 90px; height: 90px;
+  background: radial-gradient(circle, rgba(79,127,255,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Main content subtle grid */
+.main-grid-bg {
+  background-image:
+    radial-gradient(circle, rgba(79,127,255,0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
