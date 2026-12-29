@@ -1,0 +1,9 @@
+# Copy to users.yaml (git-ignored) and replace each hash. Make one with:
+#   python -c "from passlib.hash import bcrypt; print(bcrypt.hash(input('Password: ')))"
+users:
+  - username: admin
+    password_hash: "REPLACE_WITH_BCRYPT_HASH"
+    role: admin
+  - username: team
+    password_hash: "REPLACE_WITH_BCRYPT_HASH"
+    role: viewer

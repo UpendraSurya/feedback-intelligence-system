@@ -4,7 +4,19 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import pytest
 from fastapi.testclient import TestClient
+import auth
 from main import app
+
+@pytest.fixture(autouse=True)
+def users_file(tmp_path, monkeypatch):
+    """Give the tests their own login file, so no real one is needed."""
+    path = tmp_path / "users.yaml"
+    hashed = auth.pwd_context.hash("example-password")
+    path.write_text(f'users:\n  - username: admin\n    password_hash: "{hashed}"\n    role: admin\n')
+    monkeypatch.setattr(auth, "USERS_FILE", str(path))
+    auth._load_users.cache_clear()
+    yield
+    auth._load_users.cache_clear()
 
 @pytest.fixture
 def client():

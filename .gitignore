@@ -16,3 +16,6 @@ dashboard/frontend/node_modules/
 
 # OS
 .DS_Store
+
+# Login file: real users never go in git (copy users.example.yaml)
+dashboard/backend/users.yaml

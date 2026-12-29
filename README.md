@@ -86,7 +86,7 @@ Google Sheets (raw feedback)
     │   ├── auth.py                 # JWT creation and verification, bcrypt auth
     │   ├── bq_client.py            # Thread-safe BigQuery singleton client
     │   ├── config.py               # All config via environment variables
-    │   ├── users.yaml              # User credentials (bcrypt hashed passwords)
+    │   ├── users.example.yaml      # Copy to users.yaml and add your own logins
     │   ├── requirements.txt
     │   ├── routers/
     │   │   ├── overview.py         # KPI aggregations endpoint
@@ -191,7 +191,7 @@ cd dashboard/backend
 uvicorn main:app --host 0.0.0.0 --port 5173
 ```
 
-Open `http://localhost:5173` — the full dashboard loads. Default credentials are in `users.yaml`.
+Open `http://localhost:5173` — the full dashboard loads. Log in with a user you added to `dashboard/backend/users.yaml` (copy `users.example.yaml` to create it).
 
 ### 7. Run the data pipeline
 
